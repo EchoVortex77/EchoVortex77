@@ -1,16 +1,38 @@
-## Hi there 👋
+# Good morning, I'm EchoVortex77 ☕
 
-<!--
-**EchoVortex77/EchoVortex77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer. Turning coffee into commits.
 
-Here are some ideas to get you started:
+### Spoken languages
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Native Hindi, conversational Indonesian
+
+### Off the clock
+
+- ⚡ I name my servers after Greek gods.
+
+### Beyond code
+
+- Enjoys comics and coffee brewing
+- Collecting hobbies faster than time
+
+### About me
+
+- 🔭 Currently building a tiny web service
+- 💬 Ask me about performance
+- 🌱 Learning Arabic and Spanish
+- ⚡ Enjoys bug bounties and philosophy
+
+### On my radar
+
+- testing
+- CLI design
+
+### Daily drivers
+
+- Swift & iOS, Ruby, SQL, TypeScript, Lua, HTML & CSS, JavaScript & React
+
+### What I'm up to
+
+- 🔨 Building a self-hosted dashboard
+- 🧪 Exploring debugging
+- 📚 Learning Scala and OCaml
